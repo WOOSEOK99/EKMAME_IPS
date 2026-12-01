@@ -1,2 +1,5 @@
-ekgui/releases/EKGUI_0.289.11.7z filter=lfs diff=lfs merge=lfs -text
+ekgui/releases/EKGUI_*.7z filter=lfs diff=lfs merge=lfs -text
+ekgui/releases/EKGUI_0.289.8.7z -filter -diff -merge -text
+ekgui/releases/EKGUI_0.289.9.7z -filter -diff -merge -text
+ekgui/releases/EKGUI_0.289.10.7z -filter -diff -merge -text
 ekgui/releases/EKGUI_0.289.12.7z filter=lfs diff=lfs merge=lfs -text
